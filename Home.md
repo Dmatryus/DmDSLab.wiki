@@ -21,30 +21,30 @@ pip install DmDSLab[all]
 
 ### 🏗️ Основы
 - **[Установка и настройка](https://github.com/Dmatryus/DmDSLab/wiki/Installation)**
-- **[[Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)**
-- **[[Архитектура библиотеки](https://github.com/Dmatryus/DmDSLab/wiki/Architecture)](https://github.com/Dmatryus/DmDSLab/wiki/Architecture)**
+- **[Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)**
+- **[Архитектура библиотеки](https://github.com/Dmatryus/DmDSLab/wiki/Architecture)**
 
 ### 📊 Работа с данными
-- **[[ModelData - контейнер данных](https://github.com/Dmatryus/DmDSLab/wiki/ModelData)](https://github.com/Dmatryus/DmDSLab/wiki/ModelData)**
-- **[[DataSplit - разбиения данных](https://github.com/Dmatryus/DmDSLab/wiki/DataSplit)](https://github.com/Dmatryus/DmDSLab/wiki/DataSplit)**
-- **[[Создание разбиений](https://github.com/Dmatryus/DmDSLab/wiki/Data-Splitting)](https://github.com/Dmatryus/DmDSLab/wiki/Data-Splitting)**
+- **[ModelData - контейнер данных](https://github.com/Dmatryus/DmDSLab/wiki/ModelData)**
+- **[DataSplit - разбиения данных](https://github.com/Dmatryus/DmDSLab/wiki/DataSplit)**
+- **[Создание разбиений](https://github.com/Dmatryus/DmDSLab/wiki/Data-Splitting)**
 
 ### 🗄️ UCI Dataset Manager
-- **[[Обзор UCI Manager](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Overview)](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Overview)**
-- **[[Поиск и фильтрация датасетов](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Filtering)](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Filtering)**
-- **[[Загрузка данных](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Loading)](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Loading)**
-- **[[База данных датасетов](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Database)](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Database)**
+- **[Обзор UCI Manager](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Overview)**
+- **[Поиск и фильтрация датасетов](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Filtering)**
+- **[Загрузка данных](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Loading)**
+- **[База данных датасетов](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Database)**
 
 ### 🔬 Примеры использования
-- **[[Базовые примеры](https://github.com/Dmatryus/DmDSLab/wiki/Basic-Examples)](https://github.com/Dmatryus/DmDSLab/wiki/Basic-Examples)**
-- **[[Работа с UCI датасетами](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Examples)](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Examples)**
-- **[[Кросс-валидация](https://github.com/Dmatryus/DmDSLab/wiki/Cross-Validation-Examples)](https://github.com/Dmatryus/DmDSLab/wiki/Cross-Validation-Examples)**
-- **[[Интеграция с scikit-learn](https://github.com/Dmatryus/DmDSLab/wiki/Scikit-Learn-Integration)](https://github.com/Dmatryus/DmDSLab/wiki/Scikit-Learn-Integration)**
+- **[Базовые примеры](https://github.com/Dmatryus/DmDSLab/wiki/Basic-Examples)**
+- **[Работа с UCI датасетами](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Examples)**
+- **[Кросс-валидация](https://github.com/Dmatryus/DmDSLab/wiki/Cross-Validation-Examples)**
+- **[Интеграция с scikit-learn](https://github.com/Dmatryus/DmDSLab/wiki/Scikit-Learn-Integration)**
 
 ### 🛠️ Для разработчиков
-- **[[Руководство по разработке](https://github.com/Dmatryus/DmDSLab/wiki/Development-Guide)](https://github.com/Dmatryus/DmDSLab/wiki/Development-Guide)**
-- **[[API Reference](https://github.com/Dmatryus/DmDSLab/wiki/API-Reference)](https://github.com/Dmatryus/DmDSLab/wiki/API-Reference)**
-- **[[Тестирование](https://github.com/Dmatryus/DmDSLab/wiki/Testing)](https://github.com/Dmatryus/DmDSLab/wiki/Testing)**
+- **[Руководство по разработке](https://github.com/Dmatryus/DmDSLab/wiki/Development-Guide)**
+- **[API Reference](https://github.com/Dmatryus/DmDSLab/wiki/API-Reference)**
+- **[Тестирование](https://github.com/Dmatryus/DmDSLab/wiki/Testing)**
 
 ## 🎯 Ключевые возможности
 
@@ -105,22 +105,6 @@ datasets = manager.filter_datasets(
 data = manager.load_dataset(73)  # Mushroom dataset
 split = manager.load_dataset_split(73, test_size=0.2, random_state=42)
 ```
-
-## 💡 Почему DmDSLab?
-
-- **🎯 Специализация**: Создан специально для Data Science исследований
-- **📊 Структурированность**: Единый интерфейс для работы с данными
-- **🔄 Воспроизводимость**: Встроенная поддержка random_state
-- **📈 Масштабируемость**: От прототипов до больших экспериментов
-- **🧠 Удобство**: Минимум кода для максимума функциональности
-
-## 🌟 Что нового в версии 1.0.0
-
-- Полностью переработанная архитектура
-- Интеграция с UCI ML Repository
-- Расширенные возможности разбиения данных
-- Улучшенная типизация и документация
-- Поддержка Python 3.8-3.12
 
 ## 🤝 Сообщество
 
