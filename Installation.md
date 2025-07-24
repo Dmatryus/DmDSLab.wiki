@@ -332,4 +332,4 @@ print(f"UCI доступен: {dmdslab.has_uci_support()}")
 
 ---
 
-**Следующий шаг**: [[Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start) - изучите основы работы с DmDSLab!
+**Следующий шаг**: [Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start) - изучите основы работы с DmDSLab!
