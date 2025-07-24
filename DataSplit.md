@@ -980,7 +980,3 @@ model.fit(standard_split.train.features, standard_split.train.target)
 score = model.score(standard_split.test.features, standard_split.test.target)
 print(f"\nТочность на стандартном разбиении: {score:.3f}")
 ```
-
----
-
-**Следующий шаг**: Изучите [создание разбиений](https://github.com/Dmatryus/DmDSLab/wiki/Data-Splitting) для углубленного понимания техник разбиения данных!
