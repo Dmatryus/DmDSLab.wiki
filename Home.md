@@ -108,14 +108,13 @@ split = manager.load_dataset_split(73, test_size=0.2, random_state=42)
 
 ## 🤝 Сообщество
 
-- **GitHub**: [[DmDSLab Repository](https://github.com/Dmatryus/DmDSLab)](https://github.com/Dmatryus/DmDSLab)
-- **Issues**: [[Сообщить о проблеме](https://github.com/Dmatryus/DmDSLab/issues)](https://github.com/Dmatryus/DmDSLab/issues)
-- **Discussions**: [[Обсуждения](https://github.com/Dmatryus/DmDSLab/discussions)](https://github.com/Dmatryus/DmDSLab/discussions)
+- **GitHub**: [DmDSLab Repository](https://github.com/Dmatryus/DmDSLab)
+- **Issues**: [Сообщить о проблеме](https://github.com/Dmatryus/DmDSLab/issues)
+- **Discussions**: [Обсуждения](https://github.com/Dmatryus/DmDSLab/discussions)
 
 ## 📜 Лицензия
 
-DmDSLab распространяется под лицензией Apache 2.0. Подробности в [[LICENSE](https://github.com/Dmatryus/DmDSLab/blob/main/LICENSE)](https://github.com/Dmatryus/DmDSLab/blob/main/LICENSE).
-
+DmDSLab распространяется под лицензией Apache 2.0. Подробности в [LICENSE](https://github.com/Dmatryus/DmDSLab/blob/main/LICENSE)
 ---
 
-**Готовы начать?** Переходите к [[Установке и настройке](https://github.com/Dmatryus/DmDSLab/wiki/Installation)](https://github.com/Dmatryus/DmDSLab/wiki/Installation) или изучите [[Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)!
+**Готовы начать?** Переходите к [Установке и настройке](https://github.com/Dmatryus/DmDSLab/wiki/Installation) или изучите [Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)
