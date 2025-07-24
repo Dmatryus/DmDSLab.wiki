@@ -284,18 +284,18 @@ else:
 Теперь вы знаете основы работы с DmDSLab! Вот что можно изучить дальше:
 
 ### 📚 Углубленное изучение
-- **[[ModelData](https://github.com/Dmatryus/DmDSLab/wiki/ModelData)](https://github.com/Dmatryus/DmDSLab/wiki/ModelData)** - подробности работы с контейнерами данных
-- **[[UCI Dataset Manager](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Overview)](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Overview)** - полные возможности работы с датасетами
-- **[[Data Splitting](https://github.com/Dmatryus/DmDSLab/wiki/Data-Splitting)](https://github.com/Dmatryus/DmDSLab/wiki/Data-Splitting)** - расширенные возможности разбиения
+- **[ModelData](https://github.com/Dmatryus/DmDSLab/wiki/ModelData)** - подробности работы с контейнерами данных
+- **[UCI Dataset Manager](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Overview)** - полные возможности работы с датасетами
+- **[Data Splitting](https://github.com/Dmatryus/DmDSLab/wiki/Data-Splitting)** - расширенные возможности разбиения
 
 ### 🔬 Примеры применения
-- **[[Базовые примеры](https://github.com/Dmatryus/DmDSLab/wiki/Basic-Examples)](https://github.com/Dmatryus/DmDSLab/wiki/Basic-Examples)** - больше практических примеров
-- **[[Кросс-валидация](https://github.com/Dmatryus/DmDSLab/wiki/Cross-Validation-Examples)](https://github.com/Dmatryus/DmDSLab/wiki/Cross-Validation-Examples)** - продвинутые техники валидации
-- **[[Интеграция с scikit-learn](https://github.com/Dmatryus/DmDSLab/wiki/Scikit-Learn-Integration)](https://github.com/Dmatryus/DmDSLab/wiki/Scikit-Learn-Integration)** - глубокая интеграция
+- **[Базовые примеры](https://github.com/Dmatryus/DmDSLab/wiki/Basic-Examples)** - больше практических примеров
+- **[Кросс-валидация](https://github.com/Dmatryus/DmDSLab/wiki/Cross-Validation-Examples)** - продвинутые техники валидации
+- **[Интеграция с scikit-learn](https://github.com/Dmatryus/DmDSLab/wiki/Scikit-Learn-Integration)** - глубокая интеграция
 
 ### 🛠️ Разработка
-- **[[API Reference](https://github.com/Dmatryus/DmDSLab/wiki/API-Reference)](https://github.com/Dmatryus/DmDSLab/wiki/API-Reference)** - полная документация API
-- **[[Development Guide](https://github.com/Dmatryus/DmDSLab/wiki/Development-Guide)](https://github.com/Dmatryus/DmDSLab/wiki/Development-Guide)** - если хотите внести вклад
+- **[API Reference](https://github.com/Dmatryus/DmDSLab/wiki/API-Reference)** - полная документация API
+- **[Development Guide](https://github.com/Dmatryus/DmDSLab/wiki/Development-Guide)** - если хотите внести вклад
 
 ## 💡 Полезные советы
 
