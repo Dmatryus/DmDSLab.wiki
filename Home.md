@@ -20,7 +20,7 @@ pip install DmDSLab[all]
 ## 📖 Содержание документации
 
 ### 🏗️ Основы
-- **[[Установка и настройка](https://github.com/Dmatryus/DmDSLab/wiki/Installation)](https://github.com/Dmatryus/DmDSLab/wiki/Installation)**
+- **[Установка и настройка](https://github.com/Dmatryus/DmDSLab/wiki/Installation)**
 - **[[Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)**
 - **[[Архитектура библиотеки](https://github.com/Dmatryus/DmDSLab/wiki/Architecture)](https://github.com/Dmatryus/DmDSLab/wiki/Architecture)**
 
