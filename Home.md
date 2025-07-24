@@ -26,24 +26,9 @@ pip install DmDSLab[all]
 ### 📊 Работа с данными
 - **[ModelData - контейнер данных](https://github.com/Dmatryus/DmDSLab/wiki/ModelData)**
 - **[DataSplit - разбиения данных](https://github.com/Dmatryus/DmDSLab/wiki/DataSplit)**
-- **[Создание разбиений](https://github.com/Dmatryus/DmDSLab/wiki/Data-Splitting)**
 
 ### 🗄️ UCI Dataset Manager
 - **[Обзор UCI Manager](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Overview)**
-- **[Поиск и фильтрация датасетов](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Filtering)**
-- **[Загрузка данных](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Loading)**
-- **[База данных датасетов](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Database)**
-
-### 🔬 Примеры использования
-- **[Базовые примеры](https://github.com/Dmatryus/DmDSLab/wiki/Basic-Examples)**
-- **[Работа с UCI датасетами](https://github.com/Dmatryus/DmDSLab/wiki/UCI-Examples)**
-- **[Кросс-валидация](https://github.com/Dmatryus/DmDSLab/wiki/Cross-Validation-Examples)**
-- **[Интеграция с scikit-learn](https://github.com/Dmatryus/DmDSLab/wiki/Scikit-Learn-Integration)**
-
-### 🛠️ Для разработчиков
-- **[Руководство по разработке](https://github.com/Dmatryus/DmDSLab/wiki/Development-Guide)**
-- **[API Reference](https://github.com/Dmatryus/DmDSLab/wiki/API-Reference)**
-- **[Тестирование](https://github.com/Dmatryus/DmDSLab/wiki/Testing)**
 
 ## 🎯 Ключевые возможности
 
@@ -55,7 +40,6 @@ pip install DmDSLab[all]
 ### 🗃️ UCI Dataset Manager
 - Доступ к 30+ предварительно настроенным датасетам UCI ML Repository
 - Фильтрация по типу задач, размеру, домену
-- Автоматическое кэширование
 - Интеграция с контейнерами данных
 
 ### ⚡ Автоматизация
