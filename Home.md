@@ -22,7 +22,6 @@ pip install DmDSLab[all]
 ### 🏗️ Основы
 - **[Установка и настройка](https://github.com/Dmatryus/DmDSLab/wiki/Installation)**
 - **[Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)**
-- **[Архитектура библиотеки](https://github.com/Dmatryus/DmDSLab/wiki/Architecture)**
 
 ### 📊 Работа с данными
 - **[ModelData - контейнер данных](https://github.com/Dmatryus/DmDSLab/wiki/ModelData)**
