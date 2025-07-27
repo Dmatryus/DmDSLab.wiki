@@ -95,59 +95,117 @@ split = manager.load_dataset_split(73, test_size=0.2, random_state=42)
 - **Issues**: [Сообщить о проблеме](https://github.com/Dmatryus/DmDSLab/issues)
 - **Discussions**: [Обсуждения](https://github.com/Dmatryus/DmDSLab/discussions)
 
+## Схема работы
+ ### Архитектура классов
+```mermaid
+classDiagram
+    %% Основные классы модуля
+    class UCIDatasetManager {
+        -Path db_path
+        -__init__(db_path)
+        -_init_db()
+        -_get_db_path()
+        +add_dataset(DatasetInfo)
+        +get_dataset_info(int) DatasetInfo
+        +filter_datasets(**kwargs) List~DatasetInfo~
+        +load_dataset(int) ModelData
+        +load_dataset_split(int, **kwargs) DataSplit
+        +load_dataset_kfold(int, **kwargs) List~DataSplit~
+        +get_statistics() Dict
+        +delete_dataset(int) bool
+        +delete_all_datasets() int
+        +close()
+    }
+
+    class DatasetInfo {
+        +int id
+        +str name
+        +str url
+        +int n_instances
+        +int n_features
+        +TaskType task_type
+        +Domain domain
+        +Dict class_balance
+        +str description
+        +int year
+        +bool has_missing_values
+        +bool is_imbalanced
+        +float imbalance_ratio
+        +List feature_names
+        +str target_name
+        +to_dict() Dict
+        +from_dict(Dict) DatasetInfo
+        +to_data_info() DataInfo
+    }
+
+    class TaskType {
+        <<enumeration>>
+        BINARY_CLASSIFICATION
+        MULTICLASS_CLASSIFICATION
+        REGRESSION
+        CLUSTERING
+    }
+
+    class Domain {
+        <<enumeration>>
+        BIOLOGY
+        FINANCE
+        MEDICINE
+        PHYSICS
+        SOCIAL
+        CYBERSECURITY
+        ...
+    }
+
+    %% Внешние классы из ml_data_container
+    class ModelData {
+        +features: ndarray
+        +target: ndarray
+        +feature_names: List
+        +info: DataInfo
+    }
+
+    class DataSplit {
+        +train: ModelData
+        +test: ModelData
+        +validation: ModelData
+        +split_info: Dict
+    }
+
+    class DataInfo {
+        +name: str
+        +description: str
+        +source: str
+        +metadata: Dict
+    }
+
+    %% Внешние зависимости
+    class ucimlrepo {
+        <<external>>
+        +fetch_ucirepo(id) Dataset
+    }
+
+    class SQLite {
+        <<database>>
+        datasets table
+    }
+
+    %% Связи
+    UCIDatasetManager --> DatasetInfo : manages
+    UCIDatasetManager --> SQLite : uses
+    UCIDatasetManager --> ModelData : creates
+    UCIDatasetManager --> DataSplit : creates
+    UCIDatasetManager --> ucimlrepo : fetches data
+    DatasetInfo --> TaskType : has
+    DatasetInfo --> Domain : has
+    DatasetInfo --> DataInfo : converts to
+    DataSplit --> ModelData : contains
+    ModelData --> DataInfo : has
+```
+
 ## 📜 Лицензия
 
 DmDSLab распространяется под лицензией Apache 2.0. Подробности в [LICENSE](https://github.com/Dmatryus/DmDSLab/blob/main/LICENSE)
 ---
 
 **Готовы начать?** Переходите к [Установке и настройке](https://github.com/Dmatryus/DmDSLab/wiki/Installation) или изучите [Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)
-
-```mermaid
-graph TB
-    subgraph "1. Подготовка данных"
-        A[UCIDatasetManager] --> B[Загрузка датасетов]
-        B --> C[Предобработка<br/>CatBoostEncoder<br/>SimpleImputer]
-        C --> D[Разделение данных<br/>train/val/test/unlabeled]
-    end
-    
-    subgraph "2. Базовое обучение"
-        D --> E[CatBoostClassifier]
-        D --> F[RandomForestClassifier]
-        D --> G[ExtraTreesClassifier]
-        D --> H[Другие модели]
-    end
-    
-    subgraph "3. Методы порогов"
-        E --> I[Бинарные методы]
-        F --> I
-        G --> I
-        H --> I
-        
-        E --> J[Мультиклассовые методы]
-        F --> J
-        G --> J
-        H --> J
-        
-        E --> K[Универсальные методы]
-        F --> K
-        G --> K
-        H --> K
-    end
-    
-    subgraph "4. Псевдо-разметка"
-        I --> L[Отбор уверенных примеров]
-        J --> L
-        K --> L
-        L --> M[Создание псевдо-меток]
-        M --> N[Дообучение модели]
-    end
-    
-    subgraph "5. Оценка и отчет"
-        N --> O[Метрики качества]
-        O --> P[Визуализация]
-        P --> Q[HTML отчет]
-    end
-    
-    style A fill:#e1f5fe
-    style Q fill:#c8e6c9
-```
