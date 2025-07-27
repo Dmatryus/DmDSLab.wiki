@@ -101,3 +101,53 @@ DmDSLab распространяется под лицензией Apache 2.0. �
 ---
 
 **Готовы начать?** Переходите к [Установке и настройке](https://github.com/Dmatryus/DmDSLab/wiki/Installation) или изучите [Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki/Quick-Start)
+
+```mermaid
+graph TB
+    subgraph "1. Подготовка данных"
+        A[UCIDatasetManager] --> B[Загрузка датасетов]
+        B --> C[Предобработка<br/>CatBoostEncoder<br/>SimpleImputer]
+        C --> D[Разделение данных<br/>train/val/test/unlabeled]
+    end
+    
+    subgraph "2. Базовое обучение"
+        D --> E[CatBoostClassifier]
+        D --> F[RandomForestClassifier]
+        D --> G[ExtraTreesClassifier]
+        D --> H[Другие модели]
+    end
+    
+    subgraph "3. Методы порогов"
+        E --> I[Бинарные методы]
+        F --> I
+        G --> I
+        H --> I
+        
+        E --> J[Мультиклассовые методы]
+        F --> J
+        G --> J
+        H --> J
+        
+        E --> K[Универсальные методы]
+        F --> K
+        G --> K
+        H --> K
+    end
+    
+    subgraph "4. Псевдо-разметка"
+        I --> L[Отбор уверенных примеров]
+        J --> L
+        K --> L
+        L --> M[Создание псевдо-меток]
+        M --> N[Дообучение модели]
+    end
+    
+    subgraph "5. Оценка и отчет"
+        N --> O[Метрики качества]
+        O --> P[Визуализация]
+        P --> Q[HTML отчет]
+    end
+    
+    style A fill:#e1f5fe
+    style Q fill:#c8e6c9
+```
