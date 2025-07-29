@@ -143,5 +143,5 @@ rmdir /s %USERPROFILE%\.uci_datasets
 ```
 
 ## См. также
-- [[Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki)](https://github.com/Dmatryus/DmDSLab/wiki) - начало работы с библиотекой
-- [[Примеры использования](https://github.com/Dmatryus/DmDSLab/wiki/Examples)](https://github.com/Dmatryus/DmDSLab/wiki/Examples) - примеры кода
+- [Быстрый старт](https://github.com/Dmatryus/DmDSLab/wiki) - начало работы с библиотекой
+- [Примеры использования](https://github.com/Dmatryus/DmDSLab/wiki/Examples) - примеры кода
